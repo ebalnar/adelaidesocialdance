@@ -87,21 +87,6 @@ const EVENTS = [
     description: "A weekly free event where people of all ages dance to different local DJs. It's about dancing like nobody is watching, connecting with yourself, having fun and moving your body. No drugs or alcohol. Lots of fun."
   },
   {
-    id: "pachanga-latin-fiesta-casablabla",
-    recurrence: "weekly",
-    dayOfWeek: 3, // Wednesday
-    name: "Pachanga · Latin Fiesta",
-    host: "Social Beat Entertainment",
-    venue: "Casablabla",
-    address: "12 Leigh Street, Adelaide",
-    time: "9:00 PM till late",
-    cost: "Free entry",
-    styles: ["Salsa", "Bachata"],
-    description: "Weekly Wednesday night Latin fiesta at Casablabla — Salsa, Bachata and Latin hits, with DJ Hugo Salcedo.",
-    note: "Grand opening Wednesday 23 September.",
-    link: "https://www.instagram.com/p/DckO2gwoFy1/"
-  },
-  {
     id: "midweek-mingle",
     recurrence: "weekly",
     dayOfWeek: 3, // Wednesday
@@ -400,6 +385,83 @@ const EVENTS = [
 
   // ------------------------------------------------------------- ONE-OFFS
   {
+    id: "throwback-thursdays-casablabla",
+    recurrence: "dated",
+    dates: [
+      "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-24", "2026-12-31",
+      "2027-01-07", "2027-01-14", "2027-01-21", "2027-01-28",
+      "2027-02-04", "2027-02-11", "2027-02-18", "2027-02-25"
+    ],
+    name: "Throwback Thursdays",
+    host: "Casablabla",
+    venue: "Casablabla",
+    address: "12 Leigh Street, Adelaide",
+    time: "From 9:00 PM",
+    cost: "Free",
+    styles: ["Salsa", "Bachata"],
+    description: "Official Welcome Summer Party launch on 3 December, then every Thursday through February. Music by DJ Hugo Salcedo — a mix of Salsa, Bachata, Reggaeton and Latin beats.",
+    link: "https://www.facebook.com/photo/?fbid=1555721653248036&set=a.553371526816392"
+  },
+  {
+    id: "sunset-social-glenelg-dec8",
+    recurrence: "dated",
+    dates: ["2026-12-08"],
+    name: "Sunset Social",
+    host: "Rotunda Dance Club",
+    venue: "Glenelg Rotunda (next to the Beach House)",
+    address: "Glenelg",
+    time: "7:15 PM for a few hours",
+    cost: "Free",
+    styles: ["Salsa"],
+    description: "Free pop-up dance — throw down a speaker and dance.",
+    note: "Check the Rotunda Dance Club Instagram for updates.",
+    link: "https://www.instagram.com/rotundadanceclub/"
+  },
+  {
+    id: "ah-hum-wine-time-dec18",
+    recurrence: "dated",
+    dates: ["2026-12-18"],
+    name: "Ah Hum! — Wine Time",
+    host: "Summertown Studios",
+    venue: "Summertown Studios",
+    address: "13 Paringa Ave, Somerton Park SA 5044",
+    time: "5:00 PM – 10:00 PM",
+    cost: "$5 entry at the door",
+    styles: [],
+    description: "Ah Hum! live as part of Wine Time — wine, music, food (The Filipino Project) and fun.",
+    note: "Live music event rather than a dance social. The flyer lists the address as 13 Paringa Ave, Somerton Park."
+  },
+  {
+    id: "la-bomba-white-xmas-fiesta-dec12",
+    recurrence: "dated",
+    dates: ["2026-12-12"],
+    name: "White Xmas Fiesta",
+    host: "La Bomba",
+    venue: "Barneys Hall",
+    address: "William St + Elizabeth St, Croydon",
+    time: "7:00 PM – 12:00 AM",
+    cost: "$15 presold / $20 on the night",
+    styles: ["Salsa", "Bachata"],
+    description: "La Bomba's epic annual party: awards, games, social dancing, bar and Latino food, plus dance jams with Dayan and Pass da Parcel.",
+    note: "Wear white + a splash of Xmas colours. Pay via PayID: 0401 811 722.",
+    link: "https://www.labomba.com.au"
+  },
+  {
+    id: "south-american-music-experience-dec12",
+    recurrence: "dated",
+    dates: ["2026-12-12"],
+    name: "South American Music Experience",
+    host: "Brazil Nuts Orchestra + Latin Soul Band",
+    venue: "UniBar Adelaide",
+    address: "University of Adelaide",
+    time: "7:00 PM",
+    cost: "See ticket link for pricing",
+    styles: ["Samba", "Salsa"],
+    description: "A celebration of the sounds of Brazil and Colombia with Brazil Nuts Orchestra and Latin Soul Band (all ages).",
+    note: "Live music show — venue/time taken from the UniBar listing; the Moshtix page wouldn't load, so confirm via the ticket link.",
+    link: "https://www.moshtix.com.au/v2/event/south-american-music-experience-brazil-nuts-orchestra-latin-soul-band-all-ag/201024"
+  },
+  {
     id: "fiesta-del-sur-nov21",
     recurrence: "dated",
     dates: ["2026-11-21"],
@@ -418,15 +480,15 @@ const EVENTS = [
     id: "tropicana-dec5-6",
     recurrence: "dated",
     dates: ["2026-12-05", "2026-12-06"],
-    name: "Tropicana",
+    name: "Tropicana — CANCELLED",
     host: "La Bomba",
     venue: "La Bomba Dance Studio",
     address: "44 Woodville Rd (corner Church Street), Woodville",
-    time: "Confirm details with La Bomba",
-    cost: "Confirm details with La Bomba",
+    time: "CANCELLED",
+    cost: "CANCELLED",
     styles: ["Salsa", "Festival"],
-    description: "La Bomba's Tropicana weekend, 5–6 December.",
-    note: "Confirm details with La Bomba for socials (info line 0401 811 722).",
+    description: "CANCELLED — La Bomba's Tropicana weekend (5–6 December) has been rescheduled to the weekend of 21 February.",
+    note: "Rescheduled to the weekend of 21 February 2027. Confirm details with La Bomba (info line 0401 811 722).",
     link: "https://www.labomba.com.au"
   },
   {
@@ -645,20 +707,6 @@ const EVENTS = [
     link: "https://www.instagram.com/thesuburbanbrew/"
   },
   {
-    id: "hugo-salcedo-bacchus-bar",
-    recurrence: "dated",
-    dates: ["2026-11-20", "2026-11-27", "2026-12-04", "2026-12-11"],
-    name: "Hugo Salcedo at Bacchus Bar",
-    host: "Hugo Salcedo",
-    venue: "Bacchus Bar",
-    time: "Check Hugo's Instagram for times",
-    cost: "Check Hugo's Instagram",
-    styles: ["Salsa", "Bachata"],
-    description: "Hugo Salcedo (DJ / live percussion) at Bacchus Bar.",
-    note: "Venue address and times not listed on the poster — confirm via Hugo's Instagram.",
-    link: "https://www.instagram.com/hugosalcedomusic/"
-  },
-  {
     id: "kols-christmas-party-dec6",
     recurrence: "dated",
     dates: ["2026-12-06"],
@@ -691,15 +739,15 @@ const EVENTS = [
     id: "spanglish-casablabla-dec26",
     recurrence: "dated",
     dates: ["2026-12-26"],
-    name: "Spanglish at Casablabla",
-    host: "Hugo Salcedo",
+    name: "Spanglish — Boxing Day Special",
+    host: "SOCIALBEAT",
     venue: "Casablabla",
     address: "12 Leigh Street, Adelaide",
-    time: "Check Hugo's Instagram for times",
-    cost: "Check Hugo's Instagram",
+    time: "9:00 PM",
+    cost: "See event page for pricing",
     styles: ["Salsa", "Bachata"],
-    description: "Spanglish night at Casablabla.",
-    link: "https://www.instagram.com/hugosalcedomusic/"
+    description: "One last Spanglish party for 2026 — big tunes, live percussion and Hora Loca at Casablabla, with Hugo Salcedo.",
+    link: "https://www.facebook.com/events/1091665446926100/"
   },
   {
     id: "hugo-salcedo-trio-cue-bar-dec6",

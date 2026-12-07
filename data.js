@@ -385,6 +385,20 @@ const EVENTS = [
 
   // ------------------------------------------------------------- ONE-OFFS
   {
+    id: "carnatal-dec19",
+    recurrence: "dated",
+    dates: ["2026-12-19"],
+    name: "CarNATAL — A Brazilian Xmas Celebration",
+    host: "CarNATAL",
+    venue: "Carclew House & Grounds",
+    address: "11 Jeffcott St, North Adelaide SA 5006",
+    time: "11:00 AM – 4:00 PM",
+    cost: "$5 tickets",
+    styles: ["Samba", "Salsa", "Bachata", "Festival"],
+    description: "The joy of Carnaval meets the magic of Christmas — two live bands, delicious Brazilian food, activities for kids and a special visit from Santa. Includes HORA LATINA social dancing with DJ Rio Vasquez playing salsa, bachata, reggaeton and Brazilian social dance rhythms. Bring the whole family!",
+    link: "https://www.facebook.com/events/2611996272647805/"
+  },
+  {
     id: "throwback-thursdays-casablabla",
     recurrence: "dated",
     dates: [
@@ -509,7 +523,7 @@ const EVENTS = [
   {
     id: "lazaro-numa-sabor-a-cuba-latin-night-nov26",
     recurrence: "dated",
-    dates: ["2026-11-26"],
+    dates: ["2026-11-26", "2026-12-17"],
     name: "Latin Night — Lazaro Numa & Sabor a Cuba",
     host: "Lazaro Numa & Sabor a Cuba",
     venue: "Mimmo",

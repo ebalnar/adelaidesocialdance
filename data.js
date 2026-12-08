@@ -385,6 +385,36 @@ const EVENTS = [
 
   // ------------------------------------------------------------- ONE-OFFS
   {
+    id: "mega-bachata-salsa-christmas-party-dec19",
+    recurrence: "dated",
+    dates: ["2026-12-19"],
+    name: "MEGA Bachata & Salsa Christmas Party",
+    host: "Adelaide Bachata Academy, Thien & Alice Bachata",
+    venue: "Unley Town Hall",
+    address: "181 Unley Rd, Unley SA 5061",
+    time: "Doors 7:45 PM · Party until 12:00 AM",
+    cost: "See ticket link for pricing (limited tickets — no door sales once at capacity)",
+    styles: ["Bachata", "Salsa"],
+    description: "A MEGA Bachata & Salsa Christmas Party at the magnificent Unley Town Hall, celebrating Adelaide Bachata Academy's 5th year anniversary. Schedule: 8pm Bachata Highlights workshop with Thien & Alice, 9pm social dancing, 9:30pm performances, 9:45pm–12am more social dancing. Music is 50-50 Bachata & Salsa on an epic sound system. Cold and pre-mixed drinks available. Free on-site parking.",
+    note: "Dress to impress in your favourite Christmas outfit — photos and videos will be taken. Limited tickets for leaders and followers to keep an even ratio; once at capacity, tickets at the door won't be available.",
+    link: "https://www.trybooking.com/DSEFB"
+  },
+  {
+    id: "gather-in-the-garden-sabor-a-cuba-dec11-12",
+    recurrence: "dated",
+    dates: ["2026-12-11", "2026-12-12"],
+    name: "Gather in the Garden — Sabor a Cuba",
+    host: "Adelaide Botanic Garden",
+    venue: "Museum Lawn, Adelaide Botanic Garden",
+    address: "Main Gate, North Terrace, Adelaide",
+    time: "Gates open 6:45 PM – 10:00 PM (last entry 9:00 PM)",
+    cost: "$22–$25 per person, kids 12 and under free",
+    styles: ["Salsa", "Festival"],
+    description: "After-hours summer night in the Botanic Garden with live Latin music from Sabor a Cuba, food trucks, bars and lush lawns. Entry to the Wildlife Photographer of the Year exhibition is free with your ticket.",
+    note: "Live music night rather than a dance social. Bring a picnic and low chairs; no BYO alcohol or glass. The Garden closes at 6:30 PM then reopens at 6:45 PM for the event.",
+    link: "https://events.humanitix.com/gather-in-the-garden-2"
+  },
+  {
     id: "carnatal-dec19",
     recurrence: "dated",
     dates: ["2026-12-19"],

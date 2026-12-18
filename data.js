@@ -216,7 +216,7 @@ const EVENTS = [
   {
     id: "rumba-buena",
     recurrence: "dated",
-    dates: ["2026-08-01", "2026-09-05", "2026-10-03", "2026-11-07", "2026-12-19"],
+    dates: ["2026-08-01", "2026-09-05", "2026-10-03", "2026-11-07", "2026-12-19", "2027-01-02"],
     name: "Rumba Buena",
     host: "DJ Rio and ChicaB",
     venue: "Mala Mia",
@@ -231,7 +231,7 @@ const EVENTS = [
   {
     id: "salsa-sundays",
     recurrence: "dated",
-    dates: ["2026-08-02", "2026-09-06", "2026-10-04", "2026-11-01", "2026-12-06"],
+    dates: ["2026-08-02", "2026-09-06", "2026-10-04", "2026-11-01", "2026-12-06", "2027-01-10", "2027-02-07", "2027-04-04", "2027-05-02", "2027-06-06", "2027-07-04"],
     name: "Salsa Sundays",
     host: "One Dance",
     venue: "Plant 4 Bowden",
@@ -240,7 +240,7 @@ const EVENTS = [
     cost: "$20",
     styles: ["Salsa", "Bachata", "Kizomba", "Zouk"],
     description: "Regarded as one of the best socials in Adelaide — a monthly event with a 2/2/2 split of Salsa, Bachata and Kiz/Zouk.",
-    note: "Held on the first Sunday of the month.",
+    note: "Usually the first Sunday of the month. January 2027 is on Sunday 10 Jan (not the 3rd), and there is no March 2027 edition.",
     link: "https://www.plant4bowden.com.au/salsa"
   },
   {
@@ -384,6 +384,20 @@ const EVENTS = [
   },
 
   // ------------------------------------------------------------- ONE-OFFS
+  {
+    id: "nochebuena-dance-amor-dec24",
+    recurrence: "dated",
+    dates: ["2026-12-24"],
+    name: "Nochebuena — A Latin Christmas with Dance Amor",
+    host: "Dance Amor",
+    venue: "HC317 Rooftop",
+    address: "317–319 Morphett Street, Adelaide",
+    time: "6:00 PM – 11:00 PM",
+    cost: "Free entry",
+    styles: ["Salsa", "Bachata"],
+    description: "A Christmas Eve night of Latin music, dancing, laughter and new friendships. Different homes, different cultures, one community — come solo, bring your partner or gather your friends. Everyone is welcome and no dance experience is needed.",
+    link: "https://www.danceamor.com.au/"
+  },
   {
     id: "mega-bachata-salsa-christmas-party-dec19",
     recurrence: "dated",
@@ -1073,7 +1087,7 @@ const EVENTS = [
   {
     id: "salsa-and-coffee-aug16",
     recurrence: "dated",
-    dates: ["2026-08-16", "2026-09-27", "2026-10-18", "2026-11-15"],
+    dates: ["2026-08-16", "2026-09-27", "2026-10-18", "2026-11-15", "2027-01-17", "2027-02-21", "2027-03-21"],
     name: "Salsa and Coffee",
     host: "Rotunda Dance Club",
     venue: "Providore 1885",
